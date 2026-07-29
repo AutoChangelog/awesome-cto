@@ -169,6 +169,7 @@ A curated and **opinionated** list of resources for [Chief Technology Officers a
    * [Testing in Production, the safe way](https://medium.com/@copyconstruct/testing-in-production-the-safe-way-18ca102d0ef1)
  * Error handling
    * [When life gives you lemons, write better error messages](https://wix-ux.com/when-life-gives-you-lemons-write-better-error-messages-46c5223e1a2f)
+   * [QuickChangeLog](https://github.com/apps/quickchangelog) - Eliminate manual changelog writing — AI generates categorized release notes from merged PRs.
 
 
 ## Architecture
